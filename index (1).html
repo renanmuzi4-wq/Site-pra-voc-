@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Sites para negócios de Búzios e região</title>
+<meta name="claude:search" content="Página de um criador de sites que vende sites para pequenos negócios de Búzios e região. Mostra três pacotes: site simples de uma página, site com funções e site completo, com preços e botão de WhatsApp para pedir orçamento. Visual claro em azul-mar e amarelo.">
+<meta name="description" content="Sites simples, com funções e completos para negócios de Búzios e região. Peça seu orçamento pelo WhatsApp.">
+<meta name="theme-color" content="#D5ECF1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#D5ECF1; --card:#FFFFFF; --ink:#0B2B33; --muted:#46636B; --sea:#0E5A6B; --sun:#FFB81C; --sun-ink:#2A1D00; --line:#B3D2DA; --wa:#178A47;
+  color-scheme:light;
+  box-sizing:border-box; padding-top:env(safe-area-inset-top,0px); padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){--bg:#0A1A1F;--card:#10262D;--ink:#E8F2F4;--muted:#9DB8BF;--sea:#5CC3D6;--line:#234149;color-scheme:dark}
+}
+:root[data-theme="dark"]{--bg:#0A1A1F;--card:#10262D;--ink:#E8F2F4;--muted:#9DB8BF;--sea:#5CC3D6;--line:#234149;color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1.05rem/1.6 "Bricolage Grotesque",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+h1,h2,h3{line-height:1.1;margin:0;letter-spacing:-.02em}
+h1{font-size:clamp(2.3rem,7.5vw,4.4rem);font-weight:800}
+h2{font-size:clamp(1.7rem,4.5vw,2.5rem);font-weight:800;margin-bottom:10px}
+h3{font-size:1.3rem;font-weight:600}
+p{margin:0 0 1em;max-width:62ch}
+.sub{color:var(--muted)}
+.btn{display:inline-block;padding:15px 26px;border-radius:10px;font:600 1.05rem "Bricolage Grotesque",system-ui,sans-serif;text-decoration:none;border:0;cursor:pointer}
+.btn:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid var(--sun);outline-offset:3px}
+.btn-wa{background:var(--wa);color:#fff}
+.btn-wa:hover{filter:brightness(1.1)}
+.btn-line{border:2px solid var(--sea);color:var(--sea);background:transparent}
+header{padding:22px 0}
+.brand{font-weight:800;font-size:1.15rem;color:var(--sea)}
+.hero{padding:34px 0 70px}
+.hero p{font-size:1.2rem;margin-top:22px}
+.hero .actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+section{padding:60px 0;border-top:1px solid var(--line)}
+/* Pacotes: cada degrau é mais alto, porque o pacote é maior */
+.plans{display:grid;gap:16px;margin-top:30px;align-items:end}
+.plan{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:26px;display:flex;flex-direction:column}
+.plan .price{font-size:2rem;font-weight:800;color:var(--sea);margin:8px 0 2px}
+.plan .from{font-size:.95rem;color:var(--muted)}
+.plan ul{padding-left:1.1em;margin:16px 0 22px;flex:1}
+.plan li{margin-bottom:8px}
+.plan.mid{border-color:var(--sea);border-width:2px}
+.plan.top{background:var(--sea);color:#fff;border-color:var(--sea)}
+.plan.top .price,.plan.top .from{color:#fff}
+.plan.top .btn-wa{background:var(--sun);color:var(--sun-ink)}
+.tag{display:inline-block;background:var(--sun);color:var(--sun-ink);font-weight:600;font-size:.85rem;padding:3px 10px;border-radius:99px;margin-bottom:8px;align-self:flex-start}
+@media(min-width:860px){
+  .plans{grid-template-columns:repeat(3,1fr)}
+  .plan.s1{min-height:420px}.plan.s2{min-height:490px}.plan.s3{min-height:560px}
+}
+.steps{counter-reset:p;list-style:none;padding:0;margin:28px 0 0;display:grid;gap:14px}
+.steps li{counter-increment:p;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px 20px 18px 64px;position:relative}
+.steps li::before{content:counter(p);position:absolute;left:18px;top:16px;width:32px;height:32px;border-radius:50%;background:var(--sun);color:var(--sun-ink);font-weight:800;display:grid;place-items:center}
+.steps b{display:block}
+@media(min-width:860px){.steps{grid-template-columns:repeat(4,1fr)}.steps li{padding:62px 18px 18px}.steps li::before{top:18px}}
+.who{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px;padding:0;list-style:none}
+.who li{border:1px solid var(--line);background:var(--card);padding:8px 16px;border-radius:99px}
+details{background:var(--card);border:1px solid var(--line);border-radius:12px;margin-bottom:10px;padding:16px 20px}
+summary{cursor:pointer;font-weight:600}
+details p{margin:12px 0 0;color:var(--muted)}
+.final{text-align:left}
+footer{padding:30px 0 100px;color:var(--muted);font-size:.95rem;border-top:1px solid var(--line)}
+.float{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom,0px));background:var(--wa);color:#fff;text-decoration:none;font-weight:600;padding:14px 20px;border-radius:99px;box-shadow:0 6px 20px rgba(0,0,0,.25);z-index:5}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<!--
+=====================================================
+COMO EDITAR ESTE SITE (leia isto primeiro)
+=====================================================
+Tudo que você pode querer trocar está no bloco "CONFIGURAÇÕES"
+logo no final deste arquivo, dentro de <script>:
+  - seu número de WhatsApp
+  - o nome que aparece no topo
+  - os preços de cada pacote
+Troque só o que está entre aspas e salve. O resto do site se atualiza sozinho.
+Os textos (títulos, listas, perguntas) estão aqui no HTML, em português normal.
+-->
+
+<header>
+  <div class="wrap"><span class="brand" data-brand>Sites Búzios</span></div>
+</header>
+
+<main>
+<div class="wrap">
+
+  <div class="hero">
+    <h1>Seu negócio no Google e no WhatsApp do cliente.</h1>
+    <p>Eu crio o site da sua empresa, pronto para celular, com botão que leva direto para o seu WhatsApp. Sem complicação: você me conta o que faz e eu entrego o site no ar.</p>
+    <div class="actions">
+      <a class="btn btn-wa" data-wa="Olá! Quero pedir um orçamento de site.">Pedir orçamento no WhatsApp</a>
+      <a class="btn btn-line" href="#pacotes">Ver pacotes e preços</a>
+    </div>
+  </div>
+
+  <section id="pacotes">
+    <h2>Escolha o tamanho do seu site</h2>
+    <p class="sub">Três pacotes. Se você não sabe qual escolher, comece pelo simples: dá para ampliar depois.</p>
+
+    <div class="plans">
+      <article class="plan s1">
+        <h3>Site simples</h3>
+        <div class="price" data-price="simples">R$ 350 a 500</div>
+        <div class="from">uma página só</div>
+        <ul>
+          <li>Uma página com tudo: quem você é, serviços, fotos e contato</li>
+          <li>Funciona bem no celular</li>
+          <li>Botão de WhatsApp em destaque</li>
+          <li>Publicado na internet com link pronto</li>
+          <li>Pronto em poucos dias</li>
+        </ul>
+        <a class="btn btn-wa" data-wa="Olá! Quero um site simples (1 página).">Quero este</a>
+      </article>
+
+      <article class="plan mid s2">
+        <span class="tag">Mais procurado</span>
+        <h3>Site com funções</h3>
+        <div class="price" data-price="funcoes">a partir de R$ 1.000</div>
+        <div class="from">o site faz algo por você</div>
+        <ul>
+          <li>Tudo do site simples</li>
+          <li>Formulário de orçamento ou de pedido</li>
+          <li>Cardápio, catálogo, galeria ou tabela de preços</li>
+          <li>Calculadora, agendamento ou outra função que seu negócio precisa</li>
+          <li>Seu próprio endereço (.com.br)</li>
+        </ul>
+        <a class="btn btn-wa" data-wa="Olá! Quero um site com funções.">Quero este</a>
+      </article>
+
+      <article class="plan top s3">
+        <h3>Site completo</h3>
+        <div class="price" data-price="completo">a partir de R$ 5.000</div>
+        <div class="from">projeto sob medida</div>
+        <ul>
+          <li>Várias páginas, com visual feito só para a sua marca</li>
+          <li>Sistema sob medida: reservas, loja, painel de controle ou área de clientes</li>
+          <li>Configuração para aparecer melhor no Google</li>
+          <li>Treinamento para você mexer no site</li>
+          <li>Suporte depois da entrega</li>
+        </ul>
+        <a class="btn btn-wa" data-wa="Olá! Quero um site completo. Podemos conversar?">Quero este</a>
+      </article>
+    </div>
+    <p class="sub" style="margin-top:18px">O valor final depende da quantidade de textos, fotos e funções. Você recebe o preço fechado antes de eu começar. <b>Pagamento somente por Pix.</b></p>
+  </section>
+
+  <section>
+    <h2>Como funciona</h2>
+    <ol class="steps">
+      <li><b>Você chama no WhatsApp</b>Conta o que seu negócio faz e o que quer no site.</li>
+      <li><b>Eu envio o preço</b>Valor fechado e prazo, sem surpresa depois. Pagamento por Pix.</li>
+      <li><b>Você aprova o site</b>Eu mostro o site pronto e faço os ajustes que você pedir.</li>
+      <li><b>O site vai ao ar</b>Você recebe o link e começa a divulgar.</li>
+    </ol>
+  </section>
+
+  <section>
+    <h2>Feito para quem atende clientes</h2>
+    <p class="sub">Se o cliente precisa te encontrar e chamar, um site ajuda.</p>
+    <ul class="who">
+      <li>Pousadas e casas de temporada</li>
+      <li>Restaurantes e bares</li>
+      <li>Serviços de limpeza</li>
+      <li>Refrigeração e manutenção</li>
+      <li>Salões e barbearias</li>
+      <li>Passeios e turismo</li>
+      <li>Profissionais autônomos</li>
+    </ul>
+    <p style="margin-top:22px">Exemplo real: <a href="https://faxina-buzios.netlify.app" target="_blank" rel="noopener" style="color:var(--sea);font-weight:600">site de um serviço de faxina de Búzios</a>.</p>
+  </section>
+
+  <section>
+    <h2>Dúvidas comuns</h2>
+    <details><summary>Preciso entender de internet?</summary><p>Não. Você só me manda as informações e as fotos. Eu cuido do resto.</p></details>
+    <details><summary>Posso pedir mudanças depois?</summary><p>Pode. Ajustes durante a criação estão incluídos. Mudanças depois da entrega a gente combina pelo WhatsApp.</p></details>
+    <details><summary>E se eu não tiver logo ou fotos?</summary><p>Dá para começar com o que você tem. Fotos reais do seu trabalho deixam o site mais forte, então vale mandar o que tiver.</p></details>
+    <details><summary>O endereço .com.br está incluso?</summary><p>No pacote com funções e no completo eu configuro o endereço para você, em nome do cliente. O valor do registro do endereço é pago à parte.</p></details>
+    <details><summary>Como eu pago?</summary><p>Somente por Pix. Eu envio os dados pelo WhatsApp, você paga e me manda o comprovante. Não aceito cartão, boleto nem dinheiro.</p></details>
+  </section>
+
+  <section class="final">
+    <h2>Vamos colocar seu negócio na internet?</h2>
+    <p class="sub">Mande uma mensagem. A conversa e o orçamento não custam nada.</p>
+    <a class="btn btn-wa" data-wa="Olá! Vi seu site e quero conversar sobre um site para o meu negócio.">Chamar no WhatsApp</a>
+  </section>
+
+</div>
+</main>
+
+<footer><div class="wrap"><span data-brand>Sites Búzios</span> · Búzios e região</div></footer>
+
+<a class="float" data-wa="Olá! Quero pedir um orçamento de site.">WhatsApp</a>
+
+<script>
+/* =====================================================
+   CONFIGURAÇÕES — troque só o que está entre aspas
+   ===================================================== */
+var CONFIG = {
+  // Seu WhatsApp: só números, com 55 + DDD + número. Ex.: "5522999999999"
+  whatsapp: "5522998018226",
+
+  // Nome que aparece no topo e no rodapé
+  nome: "Sites Búzios",
+
+  // Preços (o texto aparece do jeito que você escrever)
+  precos: {
+    simples: "R$ 350 a 500",
+    funcoes: "a partir de R$ 1.000",
+    completo: "a partir de R$ 5.000"
+  }
+};
+/* ================ fim das configurações ================ */
+
+(function () {
+  document.querySelectorAll("[data-wa]").forEach(function (el) {
+    el.href = "https://wa.me/" + CONFIG.whatsapp + "?text=" + encodeURIComponent(el.getAttribute("data-wa"));
+    el.target = "_blank"; el.rel = "noopener";
+  });
+  document.querySelectorAll("[data-brand]").forEach(function (el) { el.textContent = CONFIG.nome; });
+  document.querySelectorAll("[data-price]").forEach(function (el) {
+    var p = CONFIG.precos[el.getAttribute("data-price")];
+    if (p) el.textContent = p;
+  });
+})();
+</script>
+</body>
+</html>
